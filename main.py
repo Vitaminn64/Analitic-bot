@@ -65,7 +65,7 @@ async def load_stats():
         print("ВНИМАНИЕ: DB_CHANNEL_ID не найден!")
         return
 
-    async for msg in channel.history(limit=10):
+    async for msg in channel.history(limit=100):
         if msg.author == bot.user and msg.content.startswith("```json"):
             db_message = msg
             try:
